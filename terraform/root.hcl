@@ -42,8 +42,17 @@ generate "provider" {
         %{endif}
         %{if contains(local.providers, "vault")}
         provider "vault" {
-            token   = data.hcp_vault_secrets_secret.vault_root.secret_value
-            address = "http://localhost:8200"
+            address          = "https://vault.home.spicedelver.me"
+            # No root token: log in with the operator's AWS credentials (Vault AWS
+            # IAM auth). Role terraform-copypastabot may only manage this bot's
+            # aws/roles entry (infrastructure/vault-setup/discordbots_auth.tf).
+            skip_child_token = true
+            auth_login_aws {
+                role             = "terraform-copypastabot"
+                header_value     = "vault.home.spicedelver.me"
+                aws_region       = "ca-central-1"
+                aws_sts_endpoint = "https://sts.ca-central-1.amazonaws.com"
+            }
         }
         %{endif}
     EOF

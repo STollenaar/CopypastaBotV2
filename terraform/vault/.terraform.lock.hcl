@@ -19,24 +19,6 @@ provider "registry.opentofu.org/hashicorp/aws" {
   ]
 }
 
-provider "registry.opentofu.org/hashicorp/hcp" {
-  version     = "0.76.0"
-  constraints = "~> 0.76.0"
-  hashes = [
-    "h1:3Dl+CrolaMwbWJzAX6ruEWcz/2JPw1wTSBlLFJAJ4EA=",
-    "zh:1dcf184b77326a0b28077f21277781d796ac45cd7ace78db4433660e59ebf96e",
-    "zh:262b819bb0efb1def144d917b3ebdb1306892a720a9066bb034b189edbab742b",
-    "zh:3628a60b715acae3e918079da05682c2e617e63079e6cea6115c7f59c3034531",
-    "zh:426a0f58b888773a142433ca38ec589dbd32927a830e919618de41c24ee870bf",
-    "zh:66e9f0f25c60f09933151527476fb138f9de7cd875a15446242f8b78efb7663b",
-    "zh:76af925f5b16b4013c337ce8c58d1ecec37b8a2db6e80121b2fbf8e99eb2afd9",
-    "zh:7eb5da095a7b0b578bceca47a3f4576dfd39bbf6d3d976e231ff87cc6467bcef",
-    "zh:8986a47c5438785f4d72a14f5c79ee1ec0d5ef39f5fda79547119ee8753e7fd0",
-    "zh:a3d2263ce9fc112fd32707e767ce8bd605ed4a4c3b53591903e6c50010a5f022",
-    "zh:c8cd6bd35d6f9e14787dc9e302f2d2c19157c9a26240766e68cba142a5611e87",
-  ]
-}
-
 provider "registry.opentofu.org/hashicorp/kubernetes" {
   version     = "2.23.0"
   constraints = "~> 2.23.0"
